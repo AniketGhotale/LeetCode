@@ -521,6 +521,7 @@ The purpose of this repository is to improve my problem-solving skills, strength
 | [3280-convert-date-to-binary](https://github.com/AniketGhotale/LeetCode/tree/master/3280-convert-date-to-binary) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/AniketGhotale/LeetCode/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/AniketGhotale/LeetCode/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
+| [3370-smallest-number-with-all-set-bits](https://github.com/AniketGhotale/LeetCode/tree/master/3370-smallest-number-with-all-set-bits) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/AniketGhotale/LeetCode/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/AniketGhotale/LeetCode/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/AniketGhotale/LeetCode/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
@@ -1067,6 +1068,7 @@ The purpose of this repository is to improve my problem-solving skills, strength
 | [2917-find-the-k-or-of-an-array](https://github.com/AniketGhotale/LeetCode/tree/master/2917-find-the-k-or-of-an-array) |
 | [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/AniketGhotale/LeetCode/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/AniketGhotale/LeetCode/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
+| [3370-smallest-number-with-all-set-bits](https://github.com/AniketGhotale/LeetCode/tree/master/3370-smallest-number-with-all-set-bits) |
 ## Queue
 |  |
 | ------- |
