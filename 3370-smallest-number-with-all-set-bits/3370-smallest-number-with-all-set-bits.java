@@ -6,5 +6,12 @@ class Solution {
             }
         }
         return -1;
+        // int value = 0;
+
+        // while (value < n) {
+        //     value = (value << 1) | 1;
+        // }
+
+        // return value;
     }
 }
