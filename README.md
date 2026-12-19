@@ -1063,6 +1063,7 @@ The purpose of this repository is to improve my problem-solving skills, strength
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/AniketGhotale/LeetCode/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/AniketGhotale/LeetCode/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2506-count-pairs-of-similar-strings](https://github.com/AniketGhotale/LeetCode/tree/master/2506-count-pairs-of-similar-strings) |
+| [2595-number-of-even-and-odd-bits](https://github.com/AniketGhotale/LeetCode/tree/master/2595-number-of-even-and-odd-bits) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/AniketGhotale/LeetCode/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/AniketGhotale/LeetCode/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 | [2917-find-the-k-or-of-an-array](https://github.com/AniketGhotale/LeetCode/tree/master/2917-find-the-k-or-of-an-array) |
