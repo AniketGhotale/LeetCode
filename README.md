@@ -1073,6 +1073,7 @@ The purpose of this repository is to improve my problem-solving skills, strength
 | [2917-find-the-k-or-of-an-array](https://github.com/AniketGhotale/LeetCode/tree/master/2917-find-the-k-or-of-an-array) |
 | [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/AniketGhotale/LeetCode/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/AniketGhotale/LeetCode/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
+| [3226-number-of-bit-changes-to-make-two-integers-equal](https://github.com/AniketGhotale/LeetCode/tree/master/3226-number-of-bit-changes-to-make-two-integers-equal) |
 | [3370-smallest-number-with-all-set-bits](https://github.com/AniketGhotale/LeetCode/tree/master/3370-smallest-number-with-all-set-bits) |
 ## Queue
 |  |
