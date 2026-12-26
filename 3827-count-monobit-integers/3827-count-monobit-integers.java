@@ -7,6 +7,7 @@ class Solution {
             while(num > 1){
                 if( (num&1) != ((num>>1)&1)){
                     flag = false;
+                    break;
                 }
                 num = num>>1;
             }
