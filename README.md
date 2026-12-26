@@ -1075,6 +1075,7 @@ The purpose of this repository is to improve my problem-solving skills, strength
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/AniketGhotale/LeetCode/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3226-number-of-bit-changes-to-make-two-integers-equal](https://github.com/AniketGhotale/LeetCode/tree/master/3226-number-of-bit-changes-to-make-two-integers-equal) |
 | [3370-smallest-number-with-all-set-bits](https://github.com/AniketGhotale/LeetCode/tree/master/3370-smallest-number-with-all-set-bits) |
+| [3827-count-monobit-integers](https://github.com/AniketGhotale/LeetCode/tree/master/3827-count-monobit-integers) |
 ## Queue
 |  |
 | ------- |
@@ -1164,6 +1165,7 @@ The purpose of this repository is to improve my problem-solving skills, strength
 | [2778-sum-of-squares-of-special-elements](https://github.com/AniketGhotale/LeetCode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2843-count-symmetric-integers](https://github.com/AniketGhotale/LeetCode/tree/master/2843-count-symmetric-integers) |
 | [2951-find-the-peaks](https://github.com/AniketGhotale/LeetCode/tree/master/2951-find-the-peaks) |
+| [3827-count-monobit-integers](https://github.com/AniketGhotale/LeetCode/tree/master/3827-count-monobit-integers) |
 ## Monotonic Stack
 |  |
 | ------- |
