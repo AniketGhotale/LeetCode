@@ -1076,6 +1076,7 @@ The purpose of this repository is to improve my problem-solving skills, strength
 | [3226-number-of-bit-changes-to-make-two-integers-equal](https://github.com/AniketGhotale/LeetCode/tree/master/3226-number-of-bit-changes-to-make-two-integers-equal) |
 | [3370-smallest-number-with-all-set-bits](https://github.com/AniketGhotale/LeetCode/tree/master/3370-smallest-number-with-all-set-bits) |
 | [3827-count-monobit-integers](https://github.com/AniketGhotale/LeetCode/tree/master/3827-count-monobit-integers) |
+| [3950-exactly-one-consecutive-set-bits-pair](https://github.com/AniketGhotale/LeetCode/tree/master/3950-exactly-one-consecutive-set-bits-pair) |
 ## Queue
 |  |
 | ------- |
